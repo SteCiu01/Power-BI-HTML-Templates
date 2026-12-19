@@ -1,5 +1,7 @@
 # Power BI HTML Visual Templates
 
+![Power BI HTML Visual Templates: KPI cards, a quarterly detail table, and a waterfall chart](assets/html-templates-cover.png)
+
 [![Latest Release](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/SteCiu01/Power-BI-HTML-Templates/releases)
 
 Reusable HTML templates for custom visuals in Power BI using the HTML Content visual.
@@ -20,15 +22,17 @@ Before using these templates, you need to install the HTML Content custom visual
 
 In Power BI Desktop, click on **"Get more visuals"**
 
-<img width="350" alt="image" src="https://github.com/user-attachments/assets/00fb178d-30d4-4456-b0b5-24495bf8e91c" />
+<img width="350" alt="Power BI Get more visuals menu" src="https://github.com/user-attachments/assets/00fb178d-30d4-4456-b0b5-24495bf8e91c" />
 
 **Step 2: Install HTML Content Visual**
 
-Search for "HTML" and select **HTML Content** by Daniel Marsh-Patrick
+Search for "HTML" and select **HTML Content by Daniel Marsh-Patrick (Regular edition)**.
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/750bc324-d68b-4347-9ebb-157664a50642" />
+<img width="600" alt="HTML Content visual in the Power BI marketplace" src="https://github.com/user-attachments/assets/750bc324-d68b-4347-9ebb-157664a50642" />
 
-> **Note:** This specific visual supports all effects and features used in the templates provided in this repository.
+> These templates were developed with the regular edition of HTML Content by Daniel Marsh-Patrick. If you use HTML Content Secure (Certified), check the rendering and interactions before relying on the template. The two editions support different HTML, CSS, and SVG features.
+
+[Compare the HTML Content editions](https://html-content.com/docs/visual-editions).
 
 ---
 
